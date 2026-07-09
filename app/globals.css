@@ -1,0 +1,26 @@
+@import "tailwindcss";
+@config "../tailwind.config.ts";
+
+@layer base {
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    background: rgba(28, 31, 35, 0.7);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+  }
+  
+  .hero-gradient {
+    background: linear-gradient(to top, #111316 0%, rgba(17, 19, 22, 0.4) 50%, rgba(17, 19, 22, 0) 100%);
+  }
+  
+  .dot-leader {
+    flex-grow: 1;
+    border-bottom: 1px dotted #5b403f;
+    margin: 0 8px 5px;
+  }
+}
