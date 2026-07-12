@@ -1,23 +1,13 @@
 import Link from 'next/link';
+import Navbar from '@/components/Navbar';
+
 
 export default function MenuPage() {
   return (
     <div className="font-body-md text-body-md antialiased bg-surface text-on-surface overflow-x-hidden min-h-screen">
       {/* TopNavBar */}
-      <header className="bg-surface-container/90 backdrop-blur-md dark:bg-surface-container/90 docked full-width top-0 sticky z-50 border-b border-outline-variant shadow-md">
-        <nav className="flex justify-between items-center px-margin-desktop py-4 w-full max-w-container-max mx-auto">
-          <Link href="/" className="text-headline-md font-display-lg font-bold text-primary dark:text-primary hover:opacity-90 transition-opacity">
-            K2 Khao Daba Ke
-          </Link>
-          <div className="hidden md:flex items-center gap-8">
-            <Link className="text-on-surface-variant hover:text-primary transition-colors text-body-md font-body-md" href="/">Home</Link>
-            <Link className="text-primary border-b-2 border-primary pb-1 font-bold text-body-md font-body-md" href="/menu">Menu</Link>
-            <Link className="text-on-surface-variant hover:text-primary transition-colors text-body-md font-body-md" href="/about">About</Link>
-            <Link className="text-on-surface-variant hover:text-primary transition-colors text-body-md font-body-md" href="/order">Order Online</Link>
-          </div>
-          <Link href="/order" className="bg-primary-container text-on-primary-container px-6 py-2 rounded-full font-bold scale-95 active:scale-90 transition-transform hover:bg-surface-container-high flex items-center justify-center">Order Now</Link>
-        </nav>
-      </header>
+      <Navbar activePage="menu" />
+
 
       <main className="relative">
         {/* Hero Section */}
@@ -26,22 +16,22 @@ export default function MenuPage() {
             <img className="w-full h-full object-cover" data-alt="High-resolution, appetizing close-up of sizzling Indo-Chinese chili paneer with vibrant red peppers and green chilies" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxUMr5JhoXopyed69fxgLeb9xAWb5AszC4Pzvra0sXfb2kgTdHStr1KxZeAcB12riT6LuyHWbeVOB_eeswGXQ60hoUCfIEi9JwsmOWFET1PCH_f-qHW-06naqxu7piLnnpf-PAanMBd6BTc5wUIbVZ_LwAxIagjvW1HvkuDxdQGfpE2GttPQGRKeen_A1MK1MCHluwa9fIqlaw0VFCl9VY38U5AjEVkwrxix1U_YuM-BBYMyFx9jg68ZQMWlClkQYtyw_KhBXFVb8"/>
             <div className="absolute inset-0 hero-gradient"></div>
           </div>
-          <div className="relative z-10 px-margin-desktop pb-12 max-w-container-max mx-auto w-full">
+          <div className="relative z-10 px-margin-mobile md:px-margin-desktop pb-12 max-w-container-max mx-auto w-full">
             <div className="inline-flex items-center gap-2 bg-primary-container/20 border border-primary/30 px-3 py-1 rounded-full mb-4">
               <span className="material-symbols-outlined text-primary text-[18px]">local_fire_department</span>
               <span className="text-label-sm font-label-sm text-primary uppercase tracking-widest">Taste the Street Fusion</span>
             </div>
-            <h1 className="font-display-lg text-display-lg text-on-surface max-w-2xl">A Symphony of Spices &amp; Indo-Chinese Excellence</h1>
+            <h1 className="font-display-lg text-headline-lg-mobile md:text-display-lg text-on-surface max-w-2xl">A Symphony of Spices &amp; Indo-Chinese Excellence</h1>
             <p className="text-body-lg font-body-lg text-on-surface-variant mt-4 max-w-xl">From the heart of Lucknow to your plate, experience the boldest flavors of street gastronomy reimagined for the modern palate.</p>
           </div>
         </section>
 
         {/* Menu Categories Bento Grid */}
-        <section className="px-margin-desktop py-12 max-w-container-max mx-auto">
-          <div className="grid grid-cols-1 md:grid-cols-12 gap-gutter-desktop">
+        <section className="px-margin-mobile md:px-margin-desktop py-12 max-w-container-max mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-gutter-mobile md:gap-gutter-desktop">
             
             {/* Category 1: Chinese Starters */}
-            <div className="md:col-span-8 glass-panel p-8 rounded-xl border border-outline-variant hover:border-primary/30 transition-all duration-300">
+            <div className="md:col-span-8 glass-panel p-6 md:p-8 rounded-xl border border-outline-variant hover:border-primary/30 transition-all duration-300">
               <div className="flex items-center justify-between mb-8">
                 <div>
                   <h2 className="font-headline-lg text-headline-lg text-primary">Chinese Starters</h2>
@@ -99,7 +89,7 @@ export default function MenuPage() {
             </div>
             
             {/* Featured Image 1 */}
-            <div className="md:col-span-4 rounded-xl overflow-hidden group relative">
+            <div className="md:col-span-4 rounded-xl overflow-hidden group relative h-[250px] md:h-auto">
               <img alt="Paneer Tikka" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAG8LKCwuisujJYncTZtUyW0v6LMwiqpNu2U92HKcHHAZHami7yy3scf575tWhElQpdLoY-wOGM7Xm3PsCvH8oVC5-ho3Wq0UtCbdPHzuNP0w0nnYmVi9KZ2G9siZBrkdKid4tkfPGLHFEwqRuTmU5UQ5ug29leQyUv3LbCs6yOSvFKabxoUTidFyYVsrJXum2BYWGsvWC1OO2-UwwbepWQoB4hxg6C2KPoIHL8lRfgS0fnKRYEdWjeaDlD7ze8ylwoOvsh8PVnfA0"/>
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex flex-col justify-end p-6 pointer-events-none">
                 <span className="text-tertiary font-label-sm text-label-sm uppercase mb-1">Chef's Special</span>
@@ -108,7 +98,7 @@ export default function MenuPage() {
             </div>
 
             {/* Category 2: Noodles & Rice */}
-            <div className="md:col-span-4 glass-panel p-8 rounded-xl border border-outline-variant">
+            <div className="md:col-span-4 glass-panel p-6 md:p-8 rounded-xl border border-outline-variant">
               <h2 className="font-headline-lg text-headline-lg text-primary mb-6">Wok Specialties</h2>
               <div className="space-y-4">
                 <div className="flex items-end justify-between">
@@ -134,12 +124,12 @@ export default function MenuPage() {
             </div>
             
             {/* Category 3: Indian Main Course */}
-            <div className="md:col-span-8 glass-panel p-8 rounded-xl border border-outline-variant relative overflow-hidden">
+            <div className="md:col-span-8 glass-panel p-6 md:p-8 rounded-xl border border-outline-variant relative overflow-hidden">
               <div className="absolute top-0 right-0 w-32 h-32 opacity-10 pointer-events-none">
                 <span className="material-symbols-outlined text-[120px] text-tertiary">dinner_dining</span>
               </div>
               <h2 className="font-headline-lg text-headline-lg text-primary mb-8">Indian Main Course</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-12">
                 <div>
                   <h3 className="text-tertiary font-label-sm text-label-sm uppercase mb-4 tracking-widest border-b border-outline-variant pb-2">Paneer Gravy</h3>
                   <div className="space-y-4">
@@ -194,8 +184,8 @@ export default function MenuPage() {
             </div>
             
             {/* Category 4: Thalis - The Signature Platter */}
-            <div className="md:col-span-12 grid grid-cols-1 md:grid-cols-3 gap-gutter-desktop mt-8">
-              <div className="bg-surface-container-high p-8 rounded-xl border border-outline-variant hover:scale-[1.02] transition-transform duration-300">
+            <div className="md:col-span-12 grid grid-cols-1 md:grid-cols-3 gap-gutter-mobile md:gap-gutter-desktop mt-8">
+              <div className="bg-surface-container-high p-6 md:p-8 rounded-xl border border-outline-variant hover:scale-[1.02] transition-transform duration-300">
                 <div className="flex justify-between items-start mb-6">
                   <h3 className="font-headline-md text-headline-md text-on-surface">Nominal Thali</h3>
                   <span className="text-secondary font-label-sm text-label-sm bg-secondary/10 px-3 py-1 rounded-full">₹160</span>
@@ -208,7 +198,7 @@ export default function MenuPage() {
                   <li className="flex items-center gap-2"><span className="material-symbols-outlined text-primary text-[16px]">check_circle</span> Rice, Salad &amp; Sweet</li>
                 </ul>
               </div>
-              <div className="bg-primary-container/10 p-8 rounded-xl border-2 border-primary/40 relative transform md:-translate-y-4">
+              <div className="bg-primary-container/10 p-6 md:p-8 rounded-xl border-2 border-primary/40 relative transform md:-translate-y-4">
                 <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-primary text-on-primary px-4 py-1 rounded-full text-label-sm font-label-sm uppercase font-bold shadow-lg">Most Popular</div>
                 <div className="flex justify-between items-start mb-6">
                   <h3 className="font-headline-md text-headline-md text-on-surface">Special Thali</h3>
@@ -222,7 +212,7 @@ export default function MenuPage() {
                   <li className="flex items-center gap-2"><span className="material-symbols-outlined text-primary text-[16px]">stars</span> Jeera Rice, Raita &amp; Sweet</li>
                 </ul>
               </div>
-              <div className="bg-surface-container-high p-8 rounded-xl border border-outline-variant hover:scale-[1.02] transition-transform duration-300">
+              <div className="bg-surface-container-high p-6 md:p-8 rounded-xl border border-outline-variant hover:scale-[1.02] transition-transform duration-300">
                 <div className="flex justify-between items-start mb-6">
                   <h3 className="font-headline-md text-headline-md text-on-surface">Deluxe Thali</h3>
                   <span className="text-secondary font-label-sm text-label-sm bg-secondary/10 px-3 py-1 rounded-full">₹320</span>
@@ -238,11 +228,11 @@ export default function MenuPage() {
             </div>
             
             {/* Featured Image 2 */}
-            <div className="md:col-span-12 h-[380px] rounded-xl overflow-hidden relative mt-8">
+            <div className="md:col-span-12 h-[220px] md:h-[380px] rounded-xl overflow-hidden relative mt-8">
               <img alt="Jeera Rice" className="w-full h-full object-cover object-[center_35%]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuArCZMep-6TlQVuQMULpeb2bbXSqbcq4YRCZwh7mVsyYQr0BDFKQikq3Zlcw9oJlbnISalMWaODPQCRDC2kvBm-fzEEFwLS4W3xl-Td5ZQRmbUYZzMrWK0w8DOhau1HescSRBx9kWRNdz7CiW8mwslptxpFThuH1OF7W8xJITVUa7HhtLzuP4ZZ8go9BmvMTBBdGSujkixoMXMEAe3AVyjDhikDX3ycu9CTAiksfvfl-sNQuo-cEtt7aqZh5nCe6kfesDdg-_41cKE"/>
-              <div className="absolute inset-0 bg-gradient-to-r from-black/80 to-transparent flex items-center px-12">
+              <div className="absolute inset-0 bg-gradient-to-r from-black/80 to-transparent flex items-center px-6 md:px-12">
                 <div className="max-w-md">
-                  <h3 className="text-primary font-display-lg text-display-lg mb-2">Jeera Rice</h3>
+                  <h3 className="text-primary font-display-lg text-headline-lg-mobile md:text-display-lg mb-2">Jeera Rice</h3>
                   <p className="text-white text-body-lg">The perfect companion to our rich, aromatic curries. Long-grain Basmati tempered with cumin and ghee.</p>
                 </div>
               </div>
@@ -254,7 +244,7 @@ export default function MenuPage() {
 
       {/* Footer */}
       <footer className="bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-outline-variant mt-20">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-gutter-desktop px-margin-desktop py-12 max-w-container-max mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-gutter-mobile md:gap-gutter-desktop px-margin-mobile md:px-margin-desktop py-12 max-w-container-max mx-auto">
           <div className="col-span-1 md:col-span-2">
             <div className="text-headline-md font-display-lg text-primary mb-4">K2 Khao Daba Ke</div>
             <p className="text-on-surface-variant text-body-md max-w-sm mb-6">Crafting memories through authentic flavors. Lucknow's favorite destination for Indian and Chinese fusion cuisine.</p>
@@ -287,7 +277,7 @@ export default function MenuPage() {
             <p className="text-on-surface-variant text-body-md">Mon - Sun: 11:00 AM - 11:30 PM</p>
           </div>
         </div>
-        <div className="px-margin-desktop py-6 border-t border-outline-variant max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+        <div className="px-margin-mobile md:px-margin-desktop py-6 border-t border-outline-variant max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-label-sm font-label-sm text-on-surface-variant opacity-80">© 2024 K2 Khao Daba Ke. All rights reserved.</p>
           <div className="flex gap-8">
             <a className="text-label-sm font-label-sm text-on-surface-variant hover:text-primary" href="#">Privacy Policy</a>

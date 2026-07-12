@@ -1,34 +1,22 @@
 import Link from 'next/link';
+import Navbar from '@/components/Navbar';
+
 
 export default function AboutPage() {
   return (
     <div className="bg-background selection:bg-primary-container selection:text-white min-h-screen">
       {/* TopNavBar */}
-      <header className="bg-surface-container/90 backdrop-blur-md dark:bg-surface-container/90 docked full-width top-0 sticky z-50 border-b border-outline-variant shadow-md">
-        <nav className="flex justify-between items-center px-margin-desktop py-4 w-full max-w-container-max mx-auto">
-          <Link href="/" className="text-headline-md font-display-lg font-bold text-primary dark:text-primary tracking-tight hover:opacity-90 transition-opacity">
-            K2 Khao Daba Ke
-          </Link>
-          <div className="hidden md:flex items-center gap-8">
-            <Link className="text-on-surface-variant hover:text-primary transition-colors text-body-md font-body-md" href="/">Home</Link>
-            <Link className="text-on-surface-variant hover:text-primary transition-colors text-body-md font-body-md" href="/menu">Menu</Link>
-            <Link className="text-primary border-b-2 border-primary pb-1 font-bold text-body-md font-body-md" href="/about">About</Link>
-            <Link className="text-on-surface-variant hover:text-primary transition-colors text-body-md font-body-md" href="/order">Order Online</Link>
-          </div>
-          <Link href="/order" className="bg-primary-container text-on-primary-container px-6 py-2.5 rounded-full font-bold text-body-md scale-95 active:scale-90 transition-transform hover:brightness-110 flex items-center justify-center">
-            Order Now
-          </Link>
-        </nav>
-      </header>
+      <Navbar activePage="about" />
+
 
       <main className="relative">
         {/* Hero Section */}
         <section className="relative h-[60vh] flex items-center overflow-hidden">
           <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
-          <div className="relative z-10 px-margin-desktop max-w-container-max mx-auto w-full">
+          <div className="relative z-10 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto w-full">
             <div className="max-w-2xl">
               <span className="inline-block px-3 py-1 mb-4 rounded bg-tertiary-container/20 text-tertiary font-label-sm text-label-sm uppercase tracking-widest border border-tertiary-container/30">Since 2012</span>
-              <h1 className="font-display-lg text-display-lg text-on-surface mb-6 leading-tight">
+              <h1 className="font-display-lg text-headline-lg-mobile md:text-display-lg text-on-surface mb-6 leading-tight">
                 Our Story: From Passion to <span className="text-primary">Plate</span>
               </h1>
               <p className="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
@@ -39,10 +27,10 @@ export default function AboutPage() {
         </section>
 
         {/* Passion Section with Bento Layout */}
-        <section className="py-24 px-margin-desktop max-w-container-max mx-auto">
-          <div className="grid grid-cols-1 md:grid-cols-12 gap-gutter-desktop">
+        <section className="py-16 md:py-24 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-gutter-mobile md:gap-gutter-desktop">
             {/* Large Story Card */}
-            <div className="md:col-span-7 bg-surface-container-high/40 backdrop-blur-[20px] border border-outline-variant/10 p-10 rounded-xl flex flex-col justify-center">
+            <div className="md:col-span-7 bg-surface-container-high/40 backdrop-blur-[20px] border border-outline-variant/10 p-6 md:p-10 rounded-xl flex flex-col justify-center">
               <h2 className="font-display-lg text-headline-lg text-primary mb-6">A Legacy of Flavors</h2>
               <p className="font-body-md text-body-md text-on-surface-variant mb-6 leading-relaxed">
                 What started as a small passion project has evolved into one of Indira Nagar's most beloved food destinations. Our founders sought to bridge the gap between traditional Indian thalis and the vibrant, bold flavors of street-style Indo-Chinese cuisine.
@@ -63,7 +51,7 @@ export default function AboutPage() {
             </div>
 
             {/* Featured Image 1 */}
-            <div className="md:col-span-5 rounded-xl overflow-hidden group relative h-full min-h-[400px]">
+            <div className="md:col-span-5 rounded-xl overflow-hidden group relative h-full min-h-[250px] md:min-h-[400px]">
               <img className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A high-quality, close-up photograph of a traditional Indian thali served at K2 Khao Daba Ke." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0uAPuIHWEjFkOriQpENvwl6ynYWKU4T-n6L4R-gSDssowhtgwvi49r6ITiqvSQfEbnkax0_TmzXfuSsw-JKF_dCe2C-MXVlJ1c8UQqQ0g-xNJwiIIoZcvhWuZ-M1iAw3Zbipe-Lfwn7zjtMvHtkwAEdJZVsB0laAZO7b3XDyMYk6OSoErLvIeDnozrAfKghG3vgSSdRDt6sjA9sPM87e7PoEmlVJwcdtxHfT1oUoUaNUXU-uiQDvam3u6o_R9l8E3nhNcgX6PkJc"/>
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60"></div>
               <div className="absolute bottom-6 left-6">
@@ -72,7 +60,7 @@ export default function AboutPage() {
             </div>
 
             {/* Featured Image 2 */}
-            <div className="md:col-span-5 rounded-xl overflow-hidden group relative h-full min-h-[400px]">
+            <div className="md:col-span-5 rounded-xl overflow-hidden group relative h-full min-h-[250px] md:min-h-[400px]">
               <img className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A top-down professional food photography shot of a deluxe veg thali on a clean white tray." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMxxRtqDW-A9PaEyZO29CZK_0-Enl5N_GxtevelZGDwrLKZBtSDYmxTMJ9BVWdzQTU7B6-wDX9l89Xy2O67KfZhRPBK1uLzQIpjenxea_VZ0mQMVyTdcqxQGYLszAfil3vbxTfYtG8qQWz0kPr9Hj9FqPuuJypOGvtaJ2tsSgZQOLSQC2pMft_pDJo5k14g6rSFebd16TN3FhxTjivU8lbaE7ru_sti3niMQIJbkR3iS5oTACxwA4tzMgmUETB8dNFejV2JuWFVBk"/>
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60"></div>
               <div className="absolute bottom-6 left-6">
@@ -82,12 +70,12 @@ export default function AboutPage() {
 
             {/* Info Grid */}
             <div className="md:col-span-7 grid grid-cols-2 gap-4">
-              <div className="bg-surface-container-high p-8 rounded-xl flex flex-col items-center justify-center text-center border border-outline-variant/50">
-                <span className="text-primary font-display-lg text-display-lg mb-2">12+</span>
+              <div className="bg-surface-container-high p-4 md:p-8 rounded-xl flex flex-col items-center justify-center text-center border border-outline-variant/50">
+                <span className="text-primary font-display-lg text-4xl md:text-display-lg mb-2">12+</span>
                 <p className="text-label-sm font-label-sm text-on-surface-variant">YEARS OF PASSION</p>
               </div>
-              <div className="bg-surface-container-high p-8 rounded-xl flex flex-col items-center justify-center text-center border border-outline-variant/50">
-                <span className="text-secondary font-display-lg text-display-lg mb-2">50+</span>
+              <div className="bg-surface-container-high p-4 md:p-8 rounded-xl flex flex-col items-center justify-center text-center border border-outline-variant/50">
+                <span className="text-secondary font-display-lg text-4xl md:text-display-lg mb-2">50+</span>
                 <p className="text-label-sm font-label-sm text-on-surface-variant">CRAFTED DISHES</p>
               </div>
             </div>
@@ -95,9 +83,9 @@ export default function AboutPage() {
         </section>
 
         {/* Location & Contact Section */}
-        <section className="py-24 bg-surface-container-lowest border-t border-outline-variant">
-          <div className="px-margin-desktop max-w-container-max mx-auto">
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+        <section className="py-16 md:py-24 bg-surface-container-lowest border-t border-outline-variant">
+          <div className="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-start">
               <div className="space-y-12">
                 <div>
                   <h2 className="font-display-lg text-headline-lg text-on-surface mb-4">Find Us</h2>
@@ -162,7 +150,7 @@ export default function AboutPage() {
 
       {/* Footer */}
       <footer className="bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-outline-variant">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-gutter-desktop px-margin-desktop py-12 max-w-container-max mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-gutter-mobile md:gap-gutter-desktop px-margin-mobile md:px-margin-desktop py-12 max-w-container-max mx-auto">
           <div className="md:col-span-1">
             <div className="text-headline-md font-display-lg text-primary mb-4 font-bold">K2 KDK</div>
             <p className="text-on-surface-variant text-body-md font-body-md mb-6">Traditional taste meet modern passion in every bite. Your neighborhood's favorite stop for Indo-Chinese &amp; Desi Thalis.</p>
@@ -194,7 +182,7 @@ export default function AboutPage() {
             </div>
           </div>
         </div>
-        <div className="px-margin-desktop py-6 border-t border-outline-variant/30 flex flex-col md:flex-row justify-between items-center max-w-container-max mx-auto gap-4">
+        <div className="px-margin-mobile md:px-margin-desktop py-6 border-t border-outline-variant/30 flex flex-col md:flex-row justify-between items-center max-w-container-max mx-auto gap-4">
           <p className="text-on-surface-variant text-label-sm font-label-sm opacity-80">© 2024 K2 Khao Daba Ke. All rights reserved. 10/10, Sector 10, Indira Nagar, Lucknow.</p>
           <div className="flex gap-4">
             <span className="text-label-sm font-label-sm text-primary">DINE-IN</span>

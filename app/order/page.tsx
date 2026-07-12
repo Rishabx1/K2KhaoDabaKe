@@ -1,25 +1,13 @@
 import Link from 'next/link';
+import Navbar from '@/components/Navbar';
+
 
 export default function OrderPage() {
   return (
     <div className="bg-surface-dim text-on-surface min-h-screen">
       {/* TopNavBar */}
-      <nav className="docked full-width top-0 sticky z-50 bg-surface-container/90 backdrop-blur-md dark:bg-surface-container/90 border-b border-outline-variant shadow-md">
-        <div className="flex justify-between items-center px-margin-desktop py-4 w-full max-w-container-max mx-auto">
-          <Link href="/" className="text-headline-md font-display-lg font-bold text-primary dark:text-primary hover:opacity-90 transition-opacity">
-            K2 Khao Daba Ke
-          </Link>
-          <div className="hidden md:flex items-center gap-8">
-            <Link className="text-on-surface-variant hover:text-primary transition-colors text-body-md font-body-md" href="/">Home</Link>
-            <Link className="text-on-surface-variant hover:text-primary transition-colors text-body-md font-body-md" href="/menu">Menu</Link>
-            <Link className="text-on-surface-variant hover:text-primary transition-colors text-body-md font-body-md" href="/about">About</Link>
-            <Link className="text-primary border-b-2 border-primary pb-1 font-bold text-body-md font-body-md" href="/order">Order Online</Link>
-          </div>
-          <Link href="/order" className="bg-primary-container text-on-primary-container px-6 py-2 rounded-lg font-bold scale-95 active:scale-90 transition-transform hover:bg-surface-container-high flex items-center justify-center">
-            Order Now
-          </Link>
-        </div>
-      </nav>
+      <Navbar activePage="order" />
+
 
       <main className="min-h-screen">
         {/* Hero Section */}
@@ -85,8 +73,8 @@ export default function OrderPage() {
             </div>
 
             {/* Featured Imagery Column */}
-            <div className="lg:col-span-5 grid grid-rows-2 gap-gutter-desktop">
-              <div className="relative rounded-xl overflow-hidden shadow-2xl group">
+            <div className="lg:col-span-5 flex flex-col md:grid md:grid-rows-2 gap-gutter-mobile md:gap-gutter-desktop">
+              <div className="relative rounded-xl overflow-hidden shadow-2xl group h-[250px] md:h-auto">
                 <img className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAz7wvUOPQyKaIJP3pCf8FC0ExDMqdVF3DFgVwObJA8ktURbuTHp_Q_vTTF9r3fVHaiiRaN91A1DWb0MuB0-WhBXXPfKqnKd4dCaeNNbhbr-Syzc4_elljlNNUF7hLGiLFa1q4NlVo1nrOeUUBX8MC4gM_lbZUwVxFSdwFS34YoY8vy0PFaTWtgnR7qhfzUnvAOhpLcsGkyI9KTUSPIul9m-NdgOSonjeyslspRcZ8hoRYFZL66jTeMZB--fYxHYwk8e-_F9R3jZF4"/>
                 <div className="absolute inset-0 bg-gradient-to-t from-surface-dim/90 via-transparent to-transparent flex flex-col justify-end p-8">
                   <span className="bg-primary/20 text-primary text-label-sm font-label-sm px-3 py-1 rounded-full w-fit mb-3">BEST SELLER</span>
@@ -94,7 +82,7 @@ export default function OrderPage() {
                   <p className="text-secondary font-label-sm text-label-sm">₹249</p>
                 </div>
               </div>
-              <div className="relative rounded-xl overflow-hidden shadow-2xl group">
+              <div className="relative rounded-xl overflow-hidden shadow-2xl group h-[250px] md:h-auto">
                 <img className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAG8LKCwuisujJYncTZtUyW0v6LMwiqpNu2U92HKcHHAZHami7yy3scf575tWhElQpdLoY-wOGM7Xm3PsCvH8oVC5-ho3Wq0UtCbdPHzuNP0w0nnYmVi9KZ2G9siZBrkdKid4tkfPGLHFEwqRuTmU5UQ5ug29leQyUv3LbCs6yOSvFKabxoUTidFyYVsrJXum2BYWGsvWC1OO2-UwwbepWQoB4hxg6C2KPoIHL8lRfgS0fnKRYEdWjeaDlD7ze8ylwoOvsh8PVnfA0"/>
                 <div className="absolute inset-0 bg-gradient-to-t from-surface-dim/90 via-transparent to-transparent flex flex-col justify-end p-8">
                   <span className="bg-tertiary/20 text-tertiary text-label-sm font-label-sm px-3 py-1 rounded-full w-fit mb-3">CHEF'S SPECIAL</span>
@@ -176,7 +164,7 @@ export default function OrderPage() {
 
       {/* Footer */}
       <footer className="bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-outline-variant py-12">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-gutter-desktop px-margin-desktop max-w-container-max mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-gutter-mobile md:gap-gutter-desktop px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
           <div className="flex flex-col gap-4">
             <div className="text-headline-md font-display-lg text-primary">K2 Khao Daba Ke</div>
             <p className="text-body-md font-body-md text-on-surface-variant opacity-80">
@@ -206,7 +194,7 @@ export default function OrderPage() {
             </div>
           </div>
         </div>
-        <div className="max-w-container-max mx-auto px-margin-desktop mt-12 pt-8 border-t border-outline-variant/30 flex justify-between items-center flex-wrap gap-4">
+        <div className="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mt-12 pt-8 border-t border-outline-variant/30 flex justify-between items-center flex-wrap gap-4">
           <p className="text-label-sm font-label-sm text-on-surface-variant opacity-60">© 2024 K2 Khao Daba Ke. All rights reserved. 10/10, Sector 10, Indira Nagar, Lucknow.</p>
           <div className="flex gap-6">
             <a className="text-label-sm font-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy Policy</a>
